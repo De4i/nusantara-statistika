@@ -1,0 +1,56 @@
+:root { --teal: #0b3d3a; --teal2: #14655f; --amber: #f2b705; --amber-dark: #b88900; --ink: #1c2422; --muted: #5c6b68; --bg: #f7f3ea; --card: #ffffff; --line: #e3ddd0; --red: #b3372e; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.topbar { background: var(--teal); color: #fff; position: sticky; top: 0; z-index: 5; }
+.topbar-in { display: flex; align-items: center; gap: 24px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+.brand-mark { background: var(--amber); color: var(--teal); font-weight: 800; font-family: Arial, sans-serif; padding: 8px 10px; border-radius: 8px; font-size: 18px; }
+.brand-text strong { display: block; font-size: 19px; line-height: 1.1; }
+.brand-text small { color: #cfe3de; font-family: Arial, sans-serif; font-size: 12px; }
+.nav { display: flex; gap: 4px; flex-wrap: wrap; margin-left: auto; }
+.nav a { color: #e8f2ef; text-decoration: none; font-family: Arial, sans-serif; font-size: 14px; padding: 8px 10px; border-radius: 6px; }
+.nav a:hover, .nav a.active { background: rgba(255,255,255,.16); color: #fff; }
+main { padding: 28px 0 40px; }
+h1 { font-size: 40px; line-height: 1.1; margin: 6px 0 10px; color: var(--teal); }
+h2 { font-size: 24px; color: var(--teal); margin: 28px 0 10px; border-bottom: 3px solid var(--amber); padding-bottom: 6px; }
+h3 { font-size: 18px; margin: 0 0 6px; }
+.lede { font-size: 19px; color: #33413e; max-width: 760px; }
+.eyebrow { font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--amber-dark); font-weight: 700; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 22px 0; }
+.kpi { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; text-decoration: none; color: var(--ink); }
+.kpi:hover { border-color: var(--teal2); }
+.kpi b { display: block; font-size: 30px; color: var(--teal); font-family: Arial, sans-serif; }
+.kpi span { font-family: Arial, sans-serif; font-size: 13px; font-weight: 700; }
+.kpi small { display: block; color: var(--muted); font-size: 12px; font-family: Arial, sans-serif; margin-top: 4px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+.card p { margin: 6px 0; }
+.source { font-size: 13px; color: var(--muted); font-family: Arial, sans-serif; }
+.bar-row { display: grid; grid-template-columns: 110px 1fr 64px; gap: 10px; align-items: center; margin: 8px 0; font-family: Arial, sans-serif; font-size: 14px; }
+.bar-track { background: #ece7db; border-radius: 6px; height: 18px; overflow: hidden; }
+.bar-fill { background: var(--teal2); height: 100%; border-radius: 6px; }
+.bar-fill.neg { background: var(--red); }
+.bar-fill.amber { background: var(--amber); }
+table { width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+th { background: var(--teal); color: #fff; }
+tr:hover td { background: #fdf6dd; }
+button, input, select { font-family: Arial, sans-serif; font-size: 14px; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0; }
+.controls input { flex: 1; min-width: 200px; padding: 10px 12px; border: 1px solid #c9c2b2; border-radius: 8px; }
+.controls button, .btn { padding: 10px 14px; border: 1px solid var(--teal); background: #fff; color: var(--teal); border-radius: 8px; cursor: pointer; font-weight: 700; }
+.controls button.on, .btn.primary { background: var(--teal); color: #fff; }
+.btn { text-decoration: none; display: inline-block; }
+.callout { background: #fff7d6; border-left: 5px solid var(--amber); padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 18px 0; }
+.footer { background: var(--teal); color: #d8e6e2; padding: 22px 0 30px; font-family: Arial, sans-serif; font-size: 13px; }
+.footer a { color: #fff; }
+.big { font-size: 34px; font-weight: 800; color: var(--teal); font-family: Arial, sans-serif; }
+@media (max-width: 760px) {
+  h1 { font-size: 30px; }
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .grid2 { grid-template-columns: 1fr; }
+  .nav { margin-left: 0; }
+  .bar-row { grid-template-columns: 74px 1fr 52px; font-size: 13px; }
+  table { font-size: 13px; }
+}
